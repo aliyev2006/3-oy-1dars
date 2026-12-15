@@ -1,7 +1,7 @@
-car = {}
+mashina = {}
 
-car["brand"] = "Chevrolet"
-car["model"] = "Malibu"
-car["color"] = "Black"
+mashina["brand"] = "Chevrolet"
+mashina["model"] = "Malibu"
+mashina["color"] = "Black"
 
-print(car)
+print(mashina)

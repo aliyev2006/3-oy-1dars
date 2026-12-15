@@ -1,14 +1,14 @@
-student = {
+oquvchi = {
     "name": "Jasur",
     "math": 4,
     "english": 3,
     "python": 5
 }
 
-print(student["name"])
+print(oquvchi["name"])
 
-student["english"] = 4
-del student["math"]
-student["programming"] = 5
+oquvchi["english"] = 4
+del oquvchi["math"]
+oquvchi["programming"] = 5
 
-print(student)
+print(oquvchi)

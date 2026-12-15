@@ -1,11 +1,11 @@
-phone = {
+telefon = {
     "brand": "Apple",
     "model": "iPhone 15",
     "color": "Blue",
     "memory": 128
 }
 
-del phone["color"]
-del phone["memory"]
+del telefon["color"]
+del telefon["memory"]
 
-print(phone)
+print(telefon)

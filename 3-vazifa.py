@@ -1,11 +1,11 @@
-computer = {
+kompyuter = {
     "brand": "HP",
     "ram": 8,
     "price": 500
 }
 
-print(computer["brand"])
-print(computer["ram"])
+print(kompyuter["brand"])
+print(kompyuter["ram"])
 
-computer["price"] = 600
-print(computer)
+kompyuter["price"] = 600
+print(kompyuter)

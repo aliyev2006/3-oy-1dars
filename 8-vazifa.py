@@ -1,15 +1,15 @@
-book = {
+kitob = {
     "title": "Alkimyogar",
     "author": "Paulo Coelho",
     "price": 50000,
     "pages": 200
 }
 
-print(book["title"])
-print(book["author"])
+print(kitob["title"])
+print(kitob["author"])
 
-book["price"] = 60000
-book["pages"] = 250
-del book["author"]
+kitob["price"] = 60000
+kitob["pages"] = 250
+del kitob["author"]
 
-print(book)
+print(kitob)

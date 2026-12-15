@@ -1,4 +1,4 @@
-car = {
+avtomobil = {
     "brand": "BMW",
     "model": "X5",
     "year": 2020,
@@ -6,11 +6,11 @@ car = {
     "price": 50000
 }
 
-print(car["model"])
+print(avtomobil["model"])
 
-car["year"] = 2024
-car["color"] = "Black"
-car["price"] = 65000
-del car["year"]
+avtomobil["year"] = 2024
+avtomobil["color"] = "Black"
+avtomobil["price"] = 65000
+del avtomobil["year"]
 
-print(car)
+print(avtomobil)

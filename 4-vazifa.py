@@ -1,11 +1,11 @@
-player = {
+sportchi = {
     "name": "Cristiano",
     "age": 39,
     "team": "Al Nassr"
 }
 
-player["name"] = "Messi"
-player["age"] = 38
-player["team"] = "Inter Miami"
+sportchi["name"] = "Messi"
+sportchi["age"] = 38
+sportchi["team"] = "Inter Miami"
 
-print(player)
+print(sportchi)

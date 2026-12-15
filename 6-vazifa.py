@@ -1,9 +1,9 @@
-menu = {}
+menyu = {}
 
-menu["osh"] = 25000
-menu["shashlik"] = 15000
-menu["lag'mon"] = 30000
+menyu["osh"] = 25000
+menyu["shashlik"] = 15000
+menyu["lag'mon"] = 30000
 
-menu["shashlik"] = 18000
+menyu["shashlik"] = 18000
 
-print(menu)
+print(menyu)
